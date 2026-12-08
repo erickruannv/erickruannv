@@ -11,8 +11,8 @@ no desenvolvimento, com revisão e testes próprios.
 - **[NEOX drop](https://github.com/erickruannv/neox-drop)**: e-commerce com 3 bancos
   (PostgreSQL, MongoDB e Redis), cada um no seu caso de uso. FastAPI, testes com pytest e Playwright.
   [Vídeo](https://youtu.be/koEEcLRoyHg)
-- **Compra Certa** (privado): sistema de gestão de compras públicas, em avaliação por uma prefeitura.
-  React, TypeScript, Supabase.
+- **Compra Certa** (privado): sistema de gestão de compras públicas, em avaliação por uma prefeitura após um mês de testes com uso real.
+  PostgreSQL (Supabase), Vercel, desenvolvido com IA.
 - **[Análise de Frete Olist](https://github.com/caio089/Projeto-Analise-Exploratoria-FreteOlist)**:
   análise de dados de e-commerce em equipe. pandas e Streamlit.
 
